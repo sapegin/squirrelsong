@@ -480,6 +480,61 @@ a.tab .tab-inner {
   color: var(--rose-vivid);
 }
 
+/* Heat scale */
+
+.heat-demo {
+  display: grid;
+  gap: 0.65rem;
+}
+
+.heat-swatches {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.5rem;
+}
+
+.heat-swatch {
+  display: grid;
+  gap: 0.35rem;
+}
+
+.heat-swatch-chip {
+  height: 2.75rem;
+  border-radius: 0.25rem;
+  border: 0.5px solid var(--border);
+}
+
+.heat-swatch-low .heat-swatch-chip {
+  background: var(--heat-low);
+}
+
+.heat-swatch-medium .heat-swatch-chip {
+  background: var(--heat-medium);
+}
+
+.heat-swatch-high .heat-swatch-chip {
+  background: var(--heat-high);
+}
+
+.heat-swatch-label {
+  color: var(--secondary-text-foreground);
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: 0.72rem;
+  line-height: 1.3;
+}
+
+.heat-ramp {
+  height: 2.75rem;
+  border-radius: 0.25rem;
+  border: 0.5px solid var(--border);
+  background: linear-gradient(
+    90deg,
+    var(--heat-low) 0%,
+    var(--heat-medium) 50%,
+    var(--heat-high) 100%
+  );
+}
+
 /* Selection & match
  * selectionBase @ ~53% (0x88) matches VS Code selection.background.
  * selectionBackground / secondarySelectionBackground are solid fills. */

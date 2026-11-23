@@ -97,12 +97,6 @@ const EXCEPTIONS: Record<string, string[]> = {
     '#fff',
     '#111',
   ],
-  'dotfiles/src/bin/obsidian-stats.ts': [
-    // Heat chart colors
-    '#3b82f6',
-    '#faaf23',
-    '#ef4444',
-  ],
 };
 
 const CUSTOM_LINTERS = [

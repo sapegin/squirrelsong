@@ -63,6 +63,7 @@
 | <img src="http://www.thecolorapi.com/id?format=svg&named=false&hex=3f5164" width="20" height="20" alt=""> | blueDimer | #3f5164 | 63, 81, 100 |
 | <img src="http://www.thecolorapi.com/id?format=svg&named=false&hex=63a2d6" width="20" height="20" alt=""> | blueContrast | #63a2d6 | 99, 162, 214 |
 | <img src="http://www.thecolorapi.com/id?format=svg&named=false&hex=67aee1" width="20" height="20" alt=""> | blueVivid | #67aee1 | 103, 174, 225 |
+| <img src="http://www.thecolorapi.com/id?format=svg&named=false&hex=66b5ee" width="20" height="20" alt=""> | blueVivider | #66b5ee | 102, 181, 238 |
 | <img src="http://www.thecolorapi.com/id?format=svg&named=false&hex=7f61b3" width="20" height="20" alt=""> | magenta | #7f61b3 | 127, 97, 179 |
 | <img src="http://www.thecolorapi.com/id?format=svg&named=false&hex=57427a" width="20" height="20" alt=""> | magentaDim | #57427a | 87, 66, 122 |
 | <img src="http://www.thecolorapi.com/id?format=svg&named=false&hex=453461" width="20" height="20" alt=""> | magentaDimer | #453461 | 69, 52, 97 |
@@ -74,11 +75,13 @@
 | <img src="http://www.thecolorapi.com/id?format=svg&named=false&hex=332239" width="20" height="20" alt=""> | redDimmest | #332239 | 51, 34, 57 |
 | <img src="http://www.thecolorapi.com/id?format=svg&named=false&hex=ce574a" width="20" height="20" alt=""> | redContrast | #ce574a | 206, 87, 74 |
 | <img src="http://www.thecolorapi.com/id?format=svg&named=false&hex=ed6a55" width="20" height="20" alt=""> | redVivid | #ed6a55 | 237, 106, 85 |
+| <img src="http://www.thecolorapi.com/id?format=svg&named=false&hex=f7554a" width="20" height="20" alt=""> | redVivider | #f7554a | 247, 85, 74 |
 | <img src="http://www.thecolorapi.com/id?format=svg&named=false&hex=b18433" width="20" height="20" alt=""> | orange | #b18433 | 177, 132, 51 |
 | <img src="http://www.thecolorapi.com/id?format=svg&named=false&hex=73572a" width="20" height="20" alt=""> | orangeDim | #73572a | 115, 87, 42 |
 | <img src="http://www.thecolorapi.com/id?format=svg&named=false&hex=503d20" width="20" height="20" alt=""> | orangeDimer | #503d20 | 80, 61, 32 |
 | <img src="http://www.thecolorapi.com/id?format=svg&named=false&hex=d8a851" width="20" height="20" alt=""> | orangeContrast | #d8a851 | 216, 168, 81 |
 | <img src="http://www.thecolorapi.com/id?format=svg&named=false&hex=ec9a20" width="20" height="20" alt=""> | orangeVivid | #ec9a20 | 236, 154, 32 |
+| <img src="http://www.thecolorapi.com/id?format=svg&named=false&hex=f7a01e" width="20" height="20" alt=""> | orangeVivider | #f7a01e | 247, 160, 30 |
 | <img src="http://www.thecolorapi.com/id?format=svg&named=false&hex=ceb250" width="20" height="20" alt=""> | yellow | #ceb250 | 206, 178, 80 |
 | <img src="http://www.thecolorapi.com/id?format=svg&named=false&hex=87753d" width="20" height="20" alt=""> | yellowDim | #87753d | 135, 117, 61 |
 | <img src="http://www.thecolorapi.com/id?format=svg&named=false&hex=7d683a" width="20" height="20" alt=""> | yellowDimer | #7d683a | 125, 104, 58 |

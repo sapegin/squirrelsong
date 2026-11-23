@@ -55,7 +55,7 @@
 | <img src="http://www.thecolorapi.com/id?format=svg&named=false&hex=cbd9c1" width="20" height="20" alt=""> | greenDim | #cbd9c1 | 203, 217, 193 |
 | <img src="http://www.thecolorapi.com/id?format=svg&named=false&hex=dde2d7" width="20" height="20" alt=""> | greenDimer | #dde2d7 | 221, 226, 215 |
 | <img src="http://www.thecolorapi.com/id?format=svg&named=false&hex=f2f4f1" width="20" height="20" alt=""> | greenDimmest | #f2f4f1 | 242, 244, 241 |
-| <img src="http://www.thecolorapi.com/id?format=svg&named=false&hex=4d8432" width="20" height="20" alt=""> | greenContrast | #4d8432 | 73, 132, 44 |
+| <img src="http://www.thecolorapi.com/id?format=svg&named=false&hex=4d8432" width="20" height="20" alt=""> | greenContrast | #4d8432 | 77, 132, 50 |
 | <img src="http://www.thecolorapi.com/id?format=svg&named=false&hex=56a334" width="20" height="20" alt=""> | greenVivid | #56a334 | 86, 163, 52 |
 | <img src="http://www.thecolorapi.com/id?format=svg&named=false&hex=5f9b8d" width="20" height="20" alt=""> | teal | #5f9b8d | 95, 155, 141 |
 | <img src="http://www.thecolorapi.com/id?format=svg&named=false&hex=adccc5" width="20" height="20" alt=""> | tealDim | #adccc5 | 173, 204, 197 |
@@ -67,6 +67,7 @@
 | <img src="http://www.thecolorapi.com/id?format=svg&named=false&hex=dfe8ef" width="20" height="20" alt=""> | blueDimer | #dfe8ef | 223, 232, 239 |
 | <img src="http://www.thecolorapi.com/id?format=svg&named=false&hex=4b7b97" width="20" height="20" alt=""> | blueContrast | #4b7b97 | 75, 123, 151 |
 | <img src="http://www.thecolorapi.com/id?format=svg&named=false&hex=488fb2" width="20" height="20" alt=""> | blueVivid | #488fb2 | 72, 143, 178 |
+| <img src="http://www.thecolorapi.com/id?format=svg&named=false&hex=54a9de" width="20" height="20" alt=""> | blueVivider | #54a9de | 84, 169, 222 |
 | <img src="http://www.thecolorapi.com/id?format=svg&named=false&hex=ac9bc5" width="20" height="20" alt=""> | magenta | #ac9bc5 | 172, 155, 197 |
 | <img src="http://www.thecolorapi.com/id?format=svg&named=false&hex=d7cfe3" width="20" height="20" alt=""> | magentaDim | #d7cfe3 | 215, 207, 227 |
 | <img src="http://www.thecolorapi.com/id?format=svg&named=false&hex=ebe7f1" width="20" height="20" alt=""> | magentaDimer | #ebe7f1 | 235, 231, 241 |
@@ -78,11 +79,13 @@
 | <img src="http://www.thecolorapi.com/id?format=svg&named=false&hex=faf3f3" width="20" height="20" alt=""> | redDimmest | #faf3f3 | 250, 243, 243 |
 | <img src="http://www.thecolorapi.com/id?format=svg&named=false&hex=c3524a" width="20" height="20" alt=""> | redContrast | #c3524a | 195, 82, 74 |
 | <img src="http://www.thecolorapi.com/id?format=svg&named=false&hex=e3685f" width="20" height="20" alt=""> | redVivid | #e3685f | 227, 104, 95 |
+| <img src="http://www.thecolorapi.com/id?format=svg&named=false&hex=ef4a4a" width="20" height="20" alt=""> | redVivider | #ef4a4a | 239, 74, 74 |
 | <img src="http://www.thecolorapi.com/id?format=svg&named=false&hex=de9e59" width="20" height="20" alt=""> | orange | #de9e59 | 222, 158, 89 |
 | <img src="http://www.thecolorapi.com/id?format=svg&named=false&hex=eeceac" width="20" height="20" alt=""> | orangeDim | #eeceac | 238, 206, 172 |
 | <img src="http://www.thecolorapi.com/id?format=svg&named=false&hex=f7e7d5" width="20" height="20" alt=""> | orangeDimer | #f7e7d5 | 247, 231, 213 |
 | <img src="http://www.thecolorapi.com/id?format=svg&named=false&hex=b66e01" width="20" height="20" alt=""> | orangeContrast | #b66e01 | 182, 110, 1 |
 | <img src="http://www.thecolorapi.com/id?format=svg&named=false&hex=d58000" width="20" height="20" alt=""> | orangeVivid | #d58000 | 213, 128, 0 |
+| <img src="http://www.thecolorapi.com/id?format=svg&named=false&hex=f29407" width="20" height="20" alt=""> | orangeVivider | #f29407 | 231, 140, 4 |
 | <img src="http://www.thecolorapi.com/id?format=svg&named=false&hex=e4c158" width="20" height="20" alt=""> | yellow | #e4c158 | 228, 193, 88 |
 | <img src="http://www.thecolorapi.com/id?format=svg&named=false&hex=e8d8a5" width="20" height="20" alt=""> | yellowDim | #e8d8a5 | 232, 216, 165 |
 | <img src="http://www.thecolorapi.com/id?format=svg&named=false&hex=f7f0da" width="20" height="20" alt=""> | yellowDimer | #f7f0da | 247, 240, 218 |

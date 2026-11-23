@@ -21,6 +21,7 @@ Palette roles:
 - Base colors (`green`, `blue`, …): code highlighting (`code*` keys) and syntax-adjacent UI.
 - `*Contrast`: readable text (alerts, links, terminal ANSI, status labels).
 - `*Vivid`: colored icons and icon-like indicators (file icons, problems, git decorations, debug controls).
+- `*Vivider`: punchier blue / orange / red for data viz and heat scales (`heatLow`, `heatMedium`, `heatHigh`).
 
 ## Commands
 
