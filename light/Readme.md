@@ -5,7 +5,6 @@
 ## Available themes
 
 - [Alfred](../themes/Alfred)
-- [Bear](../themes/Bear)
 - [Cursor](../themes/Cursor)
 - [Fastmail](../themes/Fastmail)
 - [Firefox](../themes/Firefox)
@@ -15,8 +14,6 @@
 - [Marta File Manager](../themes/Marta)
 - [Nimble Commander](../themes/Nimble%20Commander)
 - [Obsidian](../themes/Obsidian)
-- [Pearcleaner](../themes/Pearcleaner)
-- [Peek](../themes/Peek)
 - [Prism.js](../themes/PrismJs)
 - [Slack](../themes/Slack)
 - [Sublime Text](../themes/Sublime%20Text)
@@ -24,6 +21,7 @@
 - [Vim](../themes/Vim)
 - [Visual Studio Code](../themes/VSCode)
 - [Vivaldi](../themes/Vivaldi)
+- [Zed](../themes/Zed)
 
 ## Colors
 

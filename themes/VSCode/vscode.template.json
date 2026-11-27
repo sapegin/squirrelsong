@@ -878,6 +878,7 @@
         "punctuation.separator.key-value.editorconfig",
         // Go
         "entity.name.type.go",
+        "entity.name.struct.go",
         "entity.name.package.go",
         // INI
         "punctuation.separator.key-value.ini",
@@ -935,7 +936,11 @@
         "entity.name.type.enum.rust",
         "entity.name.type.declaration.rust",
         "entity.name.namespace.rust",
+        "entity.name.struct.rust",
+        "entity.name.trait.rust",
+        "entity.name.impl.rust",
         "punctuation.definition.lifetime.rust",
+        "punctuation.accessor.rust",
         // Sass
         "punctuation.separator.key-value.scss",
         // Swift
@@ -1003,6 +1008,8 @@
       },
       "scope": [
         "entity.name.function",
+        "entity.type.function",
+        "support.macro.rust",
         "entity.name.class",
         "entity.name.type.class",
         // CSS

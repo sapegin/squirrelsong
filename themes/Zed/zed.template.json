@@ -1,0 +1,959 @@
+{
+  "$schema": "https://zed.dev/schema/themes/v0.2.0.json",
+  "name": "Squirrelsong",
+  "author": "Artem Sapegin",
+  "themes": [
+    {
+      "name": "Squirrelsong Light",
+      "appearance": "light",
+      "style": {
+        "border": "{{light:lightBorder}}",
+        "border.variant": "{{light:lightBorder}}",
+        "border.focused": "{{light:focusBorder}}",
+        "border.selected": "{{light:activeBorder}}",
+        "border.transparent": "#00000000",
+        "border.disabled": "{{light:lightBorder}}",
+        "elevated_surface.background": "{{light:uiBackground}}",
+        "surface.background": "{{light:uiBackground}}",
+        "background": "{{light:uiBackground}}",
+        "element.background": "{{light:uiBackground}}",
+        "element.hover": "{{light:hoverBackground}}",
+        "element.active": "{{light:activeBackground}}",
+        "element.selected": "{{light:activeBackground}}",
+        "element.disabled": "{{light:uiBackground}}",
+        "drop_target.background": "{{light:selectionBase}}88",
+        "ghost_element.background": "#00000000",
+        "ghost_element.hover": "{{light:hoverBackground}}",
+        "ghost_element.active": "{{light:activeBackground}}",
+        "ghost_element.selected": "{{light:activeBackground}}",
+        "ghost_element.disabled": "{{light:uiBackground}}",
+        "text": "{{light:titleForeground}}",
+        "text.muted": "{{light:textForeground}}",
+        "text.placeholder": "{{light:secondaryTextForeground}}",
+        "text.disabled": "{{light:disabledForeground}}",
+        "text.accent": "{{light:activeForeground}}",
+        "icon": "{{light:icon}}",
+        "icon.muted": "{{light:secondaryTextForeground}}",
+        "icon.disabled": "{{light:disabledForeground}}",
+        "icon.placeholder": "{{light:secondaryTextForeground}}",
+        "icon.accent": "{{light:activeIcon}}",
+        "status_bar.background": "{{light:uiBackground}}",
+        "title_bar.background": "{{light:textBackground}}",
+        "title_bar.inactive_background": "{{light:textBackground}}",
+        "toolbar.background": "{{light:textBackground}}",
+        "tab_bar.background": "{{light:uiBackground}}",
+        "tab.inactive_background": "{{light:uiBackground}}",
+        "tab.active_background": "{{light:textBackground}}",
+        "search.match_background": "{{light:matchBase}}33",
+        "search.active_match_background": "{{light:matchBase}}66",
+        "panel.background": "{{light:uiBackground}}",
+        "panel.focused_border": "{{light:focusBorder}}",
+        "pane.focused_border": "{{light:focusBorder}}",
+        "scrollbar.thumb.background": "{{light:icon}}22",
+        "scrollbar.thumb.hover_background": "{{light:icon}}44",
+        "scrollbar.thumb.border": "#00000000",
+        "scrollbar.track.background": "#00000000",
+        "scrollbar.track.border": "#00000000",
+        "editor.foreground": "{{light:textForeground}}",
+        "editor.background": "{{light:textBackground}}",
+        "editor.gutter.background": "{{light:textBackground}}",
+        "editor.subheader.background": "{{light:uiBackground}}",
+        "editor.active_line.background": "{{light:lineHighlightBackground}}",
+        "editor.highlighted_line.background": "{{light:uiBackground}}",
+        "editor.line_number": "{{light:secondaryTextForeground}}",
+        "editor.active_line_number": "{{light:activeForeground}}",
+        "editor.hover_line_number": "{{light:textForeground}}",
+        "editor.invisible": "{{light:border}}",
+        "editor.wrap_guide": "{{light:border}}",
+        "editor.active_wrap_guide": "{{light:activeBorder}}",
+        "editor.document_highlight.read_background": "#00000000",
+        "editor.document_highlight.write_background": "#00000000",
+        "terminal.background": "{{light:terminalBackground}}",
+        "terminal.foreground": "{{light:terminalForeground}}",
+        "terminal.bright_foreground": "{{light:terminalBrightWhite}}",
+        "terminal.dim_foreground": "{{light:terminalSecondaryForeground}}",
+        "terminal.ansi.black": "{{light:terminalBlack}}",
+        "terminal.ansi.bright_black": "{{light:terminalBrightBlack}}",
+        "terminal.ansi.dim_black": "{{light:terminalBrightBlack}}",
+        "terminal.ansi.red": "{{light:terminalRed}}",
+        "terminal.ansi.bright_red": "{{light:terminalBrightRed}}",
+        "terminal.ansi.dim_red": "{{light:terminalRed}}",
+        "terminal.ansi.green": "{{light:terminalGreen}}",
+        "terminal.ansi.bright_green": "{{light:terminalBrightGreen}}",
+        "terminal.ansi.dim_green": "{{light:terminalGreen}}",
+        "terminal.ansi.yellow": "{{light:terminalYellow}}",
+        "terminal.ansi.bright_yellow": "{{light:terminalBrightYellow}}",
+        "terminal.ansi.dim_yellow": "{{light:terminalYellow}}",
+        "terminal.ansi.blue": "{{light:terminalBlue}}",
+        "terminal.ansi.bright_blue": "{{light:terminalBrightBlue}}",
+        "terminal.ansi.dim_blue": "{{light:terminalBlue}}",
+        "terminal.ansi.magenta": "{{light:terminalMagenta}}",
+        "terminal.ansi.bright_magenta": "{{light:terminalBrightMagenta}}",
+        "terminal.ansi.dim_magenta": "{{light:terminalMagenta}}",
+        "terminal.ansi.cyan": "{{light:terminalCyan}}",
+        "terminal.ansi.bright_cyan": "{{light:terminalBrightCyan}}",
+        "terminal.ansi.dim_cyan": "{{light:terminalCyan}}",
+        "terminal.ansi.white": "{{light:terminalWhite}}",
+        "terminal.ansi.bright_white": "{{light:terminalBrightWhite}}",
+        "terminal.ansi.dim_white": "{{light:terminalWhite}}",
+        "link_text.hover": "{{light:linkHoverForeground}}",
+        "conflict": "{{light:warningForeground}}",
+        "conflict.background": "{{light:warningBackground}}",
+        "conflict.border": "{{light:warningBorder}}",
+        "created": "{{light:codeInserted}}",
+        "created.background": "{{light:successBackground}}",
+        "created.border": "{{light:codeInserted}}",
+        "deleted": "{{light:codeDeleted}}",
+        "deleted.background": "{{light:errorBackground}}",
+        "deleted.border": "{{light:codeDeleted}}",
+        "error": "{{light:errorForeground}}",
+        "error.background": "{{light:errorBackground}}",
+        "error.border": "{{light:errorBorder}}",
+        "hidden": "{{light:hiddenForeground}}",
+        "hidden.background": "{{light:uiBackground}}",
+        "hidden.border": "{{light:lightBorder}}",
+        "hint": "{{light:secondaryTextForeground}}",
+        "hint.background": "{{light:infoBackground}}",
+        "hint.border": "{{light:infoBorder}}",
+        "ignored": "{{light:disabledForeground}}",
+        "ignored.background": "{{light:uiBackground}}",
+        "ignored.border": "{{light:lightBorder}}",
+        "info": "{{light:infoForeground}}",
+        "info.background": "{{light:infoBackground}}",
+        "info.border": "{{light:infoBorder}}",
+        "modified": "{{light:codeProperty}}",
+        "modified.background": "{{light:infoBackground}}",
+        "modified.border": "{{light:codeProperty}}",
+        "predictive": "{{light:disabledForeground}}",
+        "predictive.background": "{{light:uiBackground}}",
+        "predictive.border": "{{light:lightBorder}}",
+        "renamed": "{{light:codeProperty}}",
+        "renamed.background": "{{light:infoBackground}}",
+        "renamed.border": "{{light:codeProperty}}",
+        "success": "{{light:successForeground}}",
+        "success.background": "{{light:successBackground}}",
+        "success.border": "{{light:successBorder}}",
+        "unreachable": "{{light:disabledForeground}}",
+        "unreachable.background": "{{light:uiBackground}}",
+        "unreachable.border": "{{light:lightBorder}}",
+        "warning": "{{light:warningForeground}}",
+        "warning.background": "{{light:warningBackground}}",
+        "warning.border": "{{light:warningBorder}}",
+        "syntax": {
+          "attribute": {
+            "color": "{{light:codeProperty}}",
+            "font_style": null,
+            "font_weight": null
+          },
+          "boolean": {
+            "color": "{{light:codeValue}}",
+            "font_style": null,
+            "font_weight": null
+          },
+          "comment": {
+            "color": "{{light:codeComment}}",
+            "font_style": null,
+            "font_weight": null
+          },
+          "comment.doc": {
+            "color": "{{light:codeComment}}",
+            "font_style": null,
+            "font_weight": null
+          },
+          "constant": {
+            "color": "{{light:codeVariable}}",
+            "font_style": "italic",
+            "font_weight": null
+          },
+          "constructor": {
+            "color": "{{light:codeFunction}}",
+            "font_style": null,
+            "font_weight": 700
+          },
+          "diff.minus": {
+            "color": "{{light:codeDeleted}}",
+            "font_style": null,
+            "font_weight": null
+          },
+          "diff.plus": {
+            "color": "{{light:codeInserted}}",
+            "font_style": null,
+            "font_weight": null
+          },
+          "embedded": {
+            "color": "{{light:textForeground}}",
+            "font_style": null,
+            "font_weight": null
+          },
+          "emphasis": {
+            "color": "{{light:textForeground}}",
+            "font_style": "italic",
+            "font_weight": null
+          },
+          "emphasis.strong": {
+            "color": "{{light:textForeground}}",
+            "font_style": null,
+            "font_weight": 700
+          },
+          "enum": {
+            "color": "{{light:codeType}}",
+            "font_style": null,
+            "font_weight": null
+          },
+          "function": {
+            "color": "{{light:codeFunction}}",
+            "font_style": null,
+            "font_weight": 700
+          },
+          "hint": {
+            "color": "{{light:secondaryTextForeground}}",
+            "font_style": null,
+            "font_weight": null
+          },
+          "keyword": {
+            "color": "{{light:codeKeyword}}",
+            "font_style": null,
+            "font_weight": 700
+          },
+          "label": {
+            "color": "{{light:codeProperty}}",
+            "font_style": null,
+            "font_weight": null
+          },
+          "link_text": {
+            "color": "{{light:textForeground}}",
+            "font_style": null,
+            "font_weight": null
+          },
+          "link_uri": {
+            "color": "{{light:codeComment}}",
+            "font_style": null,
+            "font_weight": null
+          },
+          "namespace": {
+            "color": "{{light:codeNamespace}}",
+            "font_style": null,
+            "font_weight": null
+          },
+          "number": {
+            "color": "{{light:codeValue}}",
+            "font_style": null,
+            "font_weight": null
+          },
+          "operator": {
+            "color": "{{light:codeOperator}}",
+            "font_style": null,
+            "font_weight": null
+          },
+          "predictive": {
+            "color": "{{light:disabledForeground}}",
+            "font_style": "italic",
+            "font_weight": null
+          },
+          "preproc": {
+            "color": "{{light:codeAtRule}}",
+            "font_style": null,
+            "font_weight": 700
+          },
+          "primary": {
+            "color": "{{light:textForeground}}",
+            "font_style": null,
+            "font_weight": null
+          },
+          "property": {
+            "color": "{{light:codeProperty}}",
+            "font_style": null,
+            "font_weight": null
+          },
+          "punctuation": {
+            "color": "{{light:codePunctuation}}",
+            "font_style": null,
+            "font_weight": null
+          },
+          "punctuation.bracket": {
+            "color": "{{light:codePunctuation}}",
+            "font_style": null,
+            "font_weight": null
+          },
+          "punctuation.delimiter": {
+            "color": "{{light:codePunctuation}}",
+            "font_style": null,
+            "font_weight": null
+          },
+          "punctuation.list_marker": {
+            "color": "{{light:codeComment}}",
+            "font_style": null,
+            "font_weight": null
+          },
+          "punctuation.markup": {
+            "color": "{{light:codeComment}}",
+            "font_style": null,
+            "font_weight": null
+          },
+          "punctuation.special": {
+            "color": "{{light:codeOperator}}",
+            "font_style": null,
+            "font_weight": null
+          },
+          "selector": {
+            "color": "{{light:codeTagName}}",
+            "font_style": null,
+            "font_weight": 700
+          },
+          "selector.pseudo": {
+            "color": "{{light:codeAtRule}}",
+            "font_style": null,
+            "font_weight": 700
+          },
+          "string": {
+            "color": "{{light:codeString}}",
+            "font_style": null,
+            "font_weight": null
+          },
+          "string.escape": {
+            "color": "{{light:codeEscapeCharacter}}",
+            "font_style": null,
+            "font_weight": 700
+          },
+          "string.regex": {
+            "color": "{{light:codeString}}",
+            "font_style": null,
+            "font_weight": null
+          },
+          "string.special": {
+            "color": "{{light:codeString}}",
+            "font_style": null,
+            "font_weight": null
+          },
+          "string.special.symbol": {
+            "color": "{{light:codeString}}",
+            "font_style": null,
+            "font_weight": null
+          },
+          "tag": {
+            "color": "{{light:codeTagName}}",
+            "font_style": null,
+            "font_weight": 700
+          },
+          "text.literal": {
+            "color": "{{light:codeComment}}",
+            "font_style": null,
+            "font_weight": null
+          },
+          "title": {
+            "color": "{{light:titleForeground}}",
+            "font_style": null,
+            "font_weight": 700
+          },
+          "type": {
+            "color": "{{light:codeType}}",
+            "font_style": null,
+            "font_weight": null
+          },
+          "variable": {
+            "color": "{{light:codeVariable}}",
+            "font_style": "italic",
+            "font_weight": null
+          },
+          "variable.parameter": {
+            "color": "{{light:codeVariable}}",
+            "font_style": "italic",
+            "font_weight": null
+          },
+          "variable.special": {
+            "color": "{{light:codeImportant3}}",
+            "font_style": null,
+            "font_weight": 700
+          },
+          "variant": {
+            "color": "{{light:codeType}}",
+            "font_style": null,
+            "font_weight": null
+          },
+          "punctuation.embedded": {
+            "color": "{{light:codeComment}}",
+            "font_style": null,
+            "font_weight": null
+          },
+          "punctuation.bracket.html": {
+            "color": "{{light:codeTagBrackets}}",
+            "font_style": null,
+            "font_weight": null
+          },
+          "punctuation.delimiter.html": {
+            "color": "{{light:codeTagBrackets}}",
+            "font_style": null,
+            "font_weight": null
+          },
+          "punctuation.bracket.jsx": {
+            "color": "{{light:codeTagBrackets}}",
+            "font_style": null,
+            "font_weight": null
+          },
+          "punctuation.delimiter.jsx": {
+            "color": "{{light:codeTagBrackets}}",
+            "font_style": null,
+            "font_weight": null
+          },
+          "type.unit": {
+            "color": "{{light:codeImportant2}}",
+            "font_style": null,
+            "font_weight": null
+          },
+          "unit": {
+            "color": "{{light:codeImportant2}}",
+            "font_style": null,
+            "font_weight": null
+          },
+          "selector.class": {
+            "color": "{{light:codeVariable}}",
+            "font_style": "italic",
+            "font_weight": null
+          },
+          "constant.builtin": {
+            "color": "{{light:codeValue}}",
+            "font_style": null,
+            "font_weight": null
+          },
+          "type.class": {
+            "color": "{{light:codeClass}}",
+            "font_style": null,
+            "font_weight": 700
+          },
+          "type.builtin": {
+            "color": "{{light:codeType}}",
+            "font_style": null,
+            "font_weight": null
+          }
+        },
+        "players": [
+          {
+            "cursor": "{{light:textForeground}}",
+            "background": "{{light:textForeground}}",
+            "selection": "{{light:selectionBase}}88"
+          },
+          {
+            "cursor": "{{light:magenta}}",
+            "background": "{{light:magenta}}",
+            "selection": "{{light:magenta}}33"
+          },
+          {
+            "cursor": "{{light:teal}}",
+            "background": "{{light:teal}}",
+            "selection": "{{light:teal}}33"
+          },
+          {
+            "cursor": "{{light:green}}",
+            "background": "{{light:green}}",
+            "selection": "{{light:green}}33"
+          },
+          {
+            "cursor": "{{light:orange}}",
+            "background": "{{light:orange}}",
+            "selection": "{{light:orange}}33"
+          },
+          {
+            "cursor": "{{light:red}}",
+            "background": "{{light:red}}",
+            "selection": "{{light:red}}33"
+          },
+          {
+            "cursor": "{{light:yellow}}",
+            "background": "{{light:yellow}}",
+            "selection": "{{light:yellow}}33"
+          },
+          {
+            "cursor": "{{light:rose}}",
+            "background": "{{light:rose}}",
+            "selection": "{{light:rose}}33"
+          }
+        ],
+        "version_control.added": "{{light:codeInserted}}",
+        "version_control.modified": "{{light:codeProperty}}",
+        "version_control.deleted": "{{light:codeDeleted}}",
+        "version_control.word_added": "{{light:insertedWordBackground}}",
+        "version_control.word_deleted": "{{light:deletedWordBackground}}",
+        "version_control.conflict_marker.ours": "{{light:successBackground}}",
+        "version_control.conflict_marker.theirs": "{{light:infoBackground}}",
+        "editor.document_highlight.bracket_background": "{{light:matchBase}}44",
+        "pane_group.border": "{{light:lightBorder}}"
+      }
+    },
+    {
+      "name": "Squirrelsong Dark",
+      "appearance": "dark",
+      "style": {
+        "border": "{{dark:lightBorder}}",
+        "border.variant": "{{dark:lightBorder}}",
+        "border.focused": "{{dark:focusBorder}}",
+        "border.selected": "{{dark:activeBorder}}",
+        "border.transparent": "#00000000",
+        "border.disabled": "{{dark:lightBorder}}",
+        "elevated_surface.background": "{{dark:uiBackground}}",
+        "surface.background": "{{dark:uiBackground}}",
+        "background": "{{dark:uiBackground}}",
+        "element.background": "{{dark:uiBackground}}",
+        "element.hover": "{{dark:hoverBackground}}",
+        "element.active": "{{dark:activeBackground}}",
+        "element.selected": "{{dark:activeBackground}}",
+        "element.disabled": "{{dark:uiBackground}}",
+        "drop_target.background": "{{dark:selectionBase}}88",
+        "ghost_element.background": "#00000000",
+        "ghost_element.hover": "{{dark:hoverBackground}}",
+        "ghost_element.active": "{{dark:activeBackground}}",
+        "ghost_element.selected": "{{dark:activeBackground}}",
+        "ghost_element.disabled": "{{dark:uiBackground}}",
+        "text": "{{dark:titleForeground}}",
+        "text.muted": "{{dark:textForeground}}",
+        "text.placeholder": "{{dark:secondaryTextForeground}}",
+        "text.disabled": "{{dark:disabledForeground}}",
+        "text.accent": "{{dark:activeForeground}}",
+        "icon": "{{dark:icon}}",
+        "icon.muted": "{{dark:secondaryTextForeground}}",
+        "icon.disabled": "{{dark:disabledForeground}}",
+        "icon.placeholder": "{{dark:secondaryTextForeground}}",
+        "icon.accent": "{{dark:activeIcon}}",
+        "status_bar.background": "{{dark:uiBackground}}",
+        "title_bar.background": "{{dark:textBackground}}",
+        "title_bar.inactive_background": "{{dark:textBackground}}",
+        "toolbar.background": "{{dark:textBackground}}",
+        "tab_bar.background": "{{dark:uiBackground}}",
+        "tab.inactive_background": "{{dark:uiBackground}}",
+        "tab.active_background": "{{dark:textBackground}}",
+        "search.match_background": "{{dark:matchBase}}33",
+        "search.active_match_background": "{{dark:matchBase}}66",
+        "panel.background": "{{dark:uiBackground}}",
+        "panel.focused_border": "{{dark:focusBorder}}",
+        "pane.focused_border": "{{dark:focusBorder}}",
+        "scrollbar.thumb.background": "{{dark:icon}}22",
+        "scrollbar.thumb.hover_background": "{{dark:icon}}44",
+        "scrollbar.thumb.border": "#00000000",
+        "scrollbar.track.background": "#00000000",
+        "scrollbar.track.border": "#00000000",
+        "editor.foreground": "{{dark:textForeground}}",
+        "editor.background": "{{dark:textBackground}}",
+        "editor.gutter.background": "{{dark:textBackground}}",
+        "editor.subheader.background": "{{dark:uiBackground}}",
+        "editor.active_line.background": "{{dark:lineHighlightBackground}}",
+        "editor.highlighted_line.background": "{{dark:uiBackground}}",
+        "editor.line_number": "{{dark:secondaryTextForeground}}",
+        "editor.active_line_number": "{{dark:activeForeground}}",
+        "editor.hover_line_number": "{{dark:textForeground}}",
+        "editor.invisible": "{{dark:border}}",
+        "editor.wrap_guide": "{{dark:border}}",
+        "editor.active_wrap_guide": "{{dark:activeBorder}}",
+        "editor.document_highlight.read_background": "#00000000",
+        "editor.document_highlight.write_background": "#00000000",
+        "terminal.background": "{{dark:terminalBackground}}",
+        "terminal.foreground": "{{dark:terminalForeground}}",
+        "terminal.bright_foreground": "{{dark:terminalBrightWhite}}",
+        "terminal.dim_foreground": "{{dark:terminalSecondaryForeground}}",
+        "terminal.ansi.black": "{{dark:terminalBlack}}",
+        "terminal.ansi.bright_black": "{{dark:terminalBrightBlack}}",
+        "terminal.ansi.dim_black": "{{dark:terminalBrightBlack}}",
+        "terminal.ansi.red": "{{dark:terminalRed}}",
+        "terminal.ansi.bright_red": "{{dark:terminalBrightRed}}",
+        "terminal.ansi.dim_red": "{{dark:terminalRed}}",
+        "terminal.ansi.green": "{{dark:terminalGreen}}",
+        "terminal.ansi.bright_green": "{{dark:terminalBrightGreen}}",
+        "terminal.ansi.dim_green": "{{dark:terminalGreen}}",
+        "terminal.ansi.yellow": "{{dark:terminalYellow}}",
+        "terminal.ansi.bright_yellow": "{{dark:terminalBrightYellow}}",
+        "terminal.ansi.dim_yellow": "{{dark:terminalYellow}}",
+        "terminal.ansi.blue": "{{dark:terminalBlue}}",
+        "terminal.ansi.bright_blue": "{{dark:terminalBrightBlue}}",
+        "terminal.ansi.dim_blue": "{{dark:terminalBlue}}",
+        "terminal.ansi.magenta": "{{dark:terminalMagenta}}",
+        "terminal.ansi.bright_magenta": "{{dark:terminalBrightMagenta}}",
+        "terminal.ansi.dim_magenta": "{{dark:terminalMagenta}}",
+        "terminal.ansi.cyan": "{{dark:terminalCyan}}",
+        "terminal.ansi.bright_cyan": "{{dark:terminalBrightCyan}}",
+        "terminal.ansi.dim_cyan": "{{dark:terminalCyan}}",
+        "terminal.ansi.white": "{{dark:terminalWhite}}",
+        "terminal.ansi.bright_white": "{{dark:terminalBrightWhite}}",
+        "terminal.ansi.dim_white": "{{dark:terminalWhite}}",
+        "link_text.hover": "{{dark:linkHoverForeground}}",
+        "conflict": "{{dark:warningForeground}}",
+        "conflict.background": "{{dark:warningBackground}}",
+        "conflict.border": "{{dark:warningBorder}}",
+        "created": "{{dark:codeInserted}}",
+        "created.background": "{{dark:successBackground}}",
+        "created.border": "{{dark:codeInserted}}",
+        "deleted": "{{dark:codeDeleted}}",
+        "deleted.background": "{{dark:errorBackground}}",
+        "deleted.border": "{{dark:codeDeleted}}",
+        "error": "{{dark:errorForeground}}",
+        "error.background": "{{dark:errorBackground}}",
+        "error.border": "{{dark:errorBorder}}",
+        "hidden": "{{dark:hiddenForeground}}",
+        "hidden.background": "{{dark:uiBackground}}",
+        "hidden.border": "{{dark:lightBorder}}",
+        "hint": "{{dark:secondaryTextForeground}}",
+        "hint.background": "{{dark:infoBackground}}",
+        "hint.border": "{{dark:infoBorder}}",
+        "ignored": "{{dark:disabledForeground}}",
+        "ignored.background": "{{dark:uiBackground}}",
+        "ignored.border": "{{dark:lightBorder}}",
+        "info": "{{dark:infoForeground}}",
+        "info.background": "{{dark:infoBackground}}",
+        "info.border": "{{dark:infoBorder}}",
+        "modified": "{{dark:codeProperty}}",
+        "modified.background": "{{dark:infoBackground}}",
+        "modified.border": "{{dark:codeProperty}}",
+        "predictive": "{{dark:disabledForeground}}",
+        "predictive.background": "{{dark:uiBackground}}",
+        "predictive.border": "{{dark:lightBorder}}",
+        "renamed": "{{dark:codeProperty}}",
+        "renamed.background": "{{dark:infoBackground}}",
+        "renamed.border": "{{dark:codeProperty}}",
+        "success": "{{dark:successForeground}}",
+        "success.background": "{{dark:successBackground}}",
+        "success.border": "{{dark:successBorder}}",
+        "unreachable": "{{dark:disabledForeground}}",
+        "unreachable.background": "{{dark:uiBackground}}",
+        "unreachable.border": "{{dark:lightBorder}}",
+        "warning": "{{dark:warningForeground}}",
+        "warning.background": "{{dark:warningBackground}}",
+        "warning.border": "{{dark:warningBorder}}",
+        "syntax": {
+          "attribute": {
+            "color": "{{dark:codeProperty}}",
+            "font_style": null,
+            "font_weight": null
+          },
+          "boolean": {
+            "color": "{{dark:codeValue}}",
+            "font_style": null,
+            "font_weight": null
+          },
+          "comment": {
+            "color": "{{dark:codeComment}}",
+            "font_style": null,
+            "font_weight": null
+          },
+          "comment.doc": {
+            "color": "{{dark:codeComment}}",
+            "font_style": null,
+            "font_weight": null
+          },
+          "constant": {
+            "color": "{{dark:codeVariable}}",
+            "font_style": "italic",
+            "font_weight": null
+          },
+          "constructor": {
+            "color": "{{dark:codeFunction}}",
+            "font_style": null,
+            "font_weight": 700
+          },
+          "diff.minus": {
+            "color": "{{dark:codeDeleted}}",
+            "font_style": null,
+            "font_weight": null
+          },
+          "diff.plus": {
+            "color": "{{dark:codeInserted}}",
+            "font_style": null,
+            "font_weight": null
+          },
+          "embedded": {
+            "color": "{{dark:textForeground}}",
+            "font_style": null,
+            "font_weight": null
+          },
+          "emphasis": {
+            "color": "{{dark:textForeground}}",
+            "font_style": "italic",
+            "font_weight": null
+          },
+          "emphasis.strong": {
+            "color": "{{dark:textForeground}}",
+            "font_style": null,
+            "font_weight": 700
+          },
+          "enum": {
+            "color": "{{dark:codeType}}",
+            "font_style": null,
+            "font_weight": null
+          },
+          "function": {
+            "color": "{{dark:codeFunction}}",
+            "font_style": null,
+            "font_weight": 700
+          },
+          "hint": {
+            "color": "{{dark:secondaryTextForeground}}",
+            "font_style": null,
+            "font_weight": null
+          },
+          "keyword": {
+            "color": "{{dark:codeKeyword}}",
+            "font_style": null,
+            "font_weight": 700
+          },
+          "label": {
+            "color": "{{dark:codeProperty}}",
+            "font_style": null,
+            "font_weight": null
+          },
+          "link_text": {
+            "color": "{{dark:textForeground}}",
+            "font_style": null,
+            "font_weight": null
+          },
+          "link_uri": {
+            "color": "{{dark:codeComment}}",
+            "font_style": null,
+            "font_weight": null
+          },
+          "namespace": {
+            "color": "{{dark:codeNamespace}}",
+            "font_style": null,
+            "font_weight": null
+          },
+          "number": {
+            "color": "{{dark:codeValue}}",
+            "font_style": null,
+            "font_weight": null
+          },
+          "operator": {
+            "color": "{{dark:codeOperator}}",
+            "font_style": null,
+            "font_weight": null
+          },
+          "predictive": {
+            "color": "{{dark:disabledForeground}}",
+            "font_style": "italic",
+            "font_weight": null
+          },
+          "preproc": {
+            "color": "{{dark:codeAtRule}}",
+            "font_style": null,
+            "font_weight": 700
+          },
+          "primary": {
+            "color": "{{dark:textForeground}}",
+            "font_style": null,
+            "font_weight": null
+          },
+          "property": {
+            "color": "{{dark:codeProperty}}",
+            "font_style": null,
+            "font_weight": null
+          },
+          "punctuation": {
+            "color": "{{dark:codePunctuation}}",
+            "font_style": null,
+            "font_weight": null
+          },
+          "punctuation.bracket": {
+            "color": "{{dark:codePunctuation}}",
+            "font_style": null,
+            "font_weight": null
+          },
+          "punctuation.delimiter": {
+            "color": "{{dark:codePunctuation}}",
+            "font_style": null,
+            "font_weight": null
+          },
+          "punctuation.list_marker": {
+            "color": "{{dark:codeComment}}",
+            "font_style": null,
+            "font_weight": null
+          },
+          "punctuation.markup": {
+            "color": "{{dark:codeComment}}",
+            "font_style": null,
+            "font_weight": null
+          },
+          "punctuation.special": {
+            "color": "{{dark:codeOperator}}",
+            "font_style": null,
+            "font_weight": null
+          },
+          "selector": {
+            "color": "{{dark:codeTagName}}",
+            "font_style": null,
+            "font_weight": 700
+          },
+          "selector.pseudo": {
+            "color": "{{dark:codeAtRule}}",
+            "font_style": null,
+            "font_weight": 700
+          },
+          "string": {
+            "color": "{{dark:codeString}}",
+            "font_style": null,
+            "font_weight": null
+          },
+          "string.escape": {
+            "color": "{{dark:codeEscapeCharacter}}",
+            "font_style": null,
+            "font_weight": 700
+          },
+          "string.regex": {
+            "color": "{{dark:codeString}}",
+            "font_style": null,
+            "font_weight": null
+          },
+          "string.special": {
+            "color": "{{dark:codeString}}",
+            "font_style": null,
+            "font_weight": null
+          },
+          "string.special.symbol": {
+            "color": "{{dark:codeString}}",
+            "font_style": null,
+            "font_weight": null
+          },
+          "tag": {
+            "color": "{{dark:codeTagName}}",
+            "font_style": null,
+            "font_weight": 700
+          },
+          "text.literal": {
+            "color": "{{dark:codeComment}}",
+            "font_style": null,
+            "font_weight": null
+          },
+          "title": {
+            "color": "{{dark:titleForeground}}",
+            "font_style": null,
+            "font_weight": 700
+          },
+          "type": {
+            "color": "{{dark:codeType}}",
+            "font_style": null,
+            "font_weight": null
+          },
+          "variable": {
+            "color": "{{dark:codeVariable}}",
+            "font_style": "italic",
+            "font_weight": null
+          },
+          "variable.parameter": {
+            "color": "{{dark:codeVariable}}",
+            "font_style": "italic",
+            "font_weight": null
+          },
+          "variable.special": {
+            "color": "{{dark:codeImportant3}}",
+            "font_style": null,
+            "font_weight": 700
+          },
+          "variant": {
+            "color": "{{dark:codeType}}",
+            "font_style": null,
+            "font_weight": null
+          },
+          "punctuation.embedded": {
+            "color": "{{dark:codeComment}}",
+            "font_style": null,
+            "font_weight": null
+          },
+          "punctuation.bracket.html": {
+            "color": "{{dark:codeTagBrackets}}",
+            "font_style": null,
+            "font_weight": null
+          },
+          "punctuation.delimiter.html": {
+            "color": "{{dark:codeTagBrackets}}",
+            "font_style": null,
+            "font_weight": null
+          },
+          "punctuation.bracket.jsx": {
+            "color": "{{dark:codeTagBrackets}}",
+            "font_style": null,
+            "font_weight": null
+          },
+          "punctuation.delimiter.jsx": {
+            "color": "{{dark:codeTagBrackets}}",
+            "font_style": null,
+            "font_weight": null
+          },
+          "type.unit": {
+            "color": "{{dark:codeImportant2}}",
+            "font_style": null,
+            "font_weight": null
+          },
+          "unit": {
+            "color": "{{dark:codeImportant2}}",
+            "font_style": null,
+            "font_weight": null
+          },
+          "selector.class": {
+            "color": "{{dark:codeVariable}}",
+            "font_style": "italic",
+            "font_weight": null
+          },
+          "constant.builtin": {
+            "color": "{{dark:codeValue}}",
+            "font_style": null,
+            "font_weight": null
+          },
+          "type.class": {
+            "color": "{{dark:codeClass}}",
+            "font_style": null,
+            "font_weight": 700
+          },
+          "type.builtin": {
+            "color": "{{dark:codeType}}",
+            "font_style": null,
+            "font_weight": null
+          }
+        },
+        "players": [
+          {
+            "cursor": "{{dark:textForeground}}",
+            "background": "{{dark:textForeground}}",
+            "selection": "{{dark:selectionBase}}88"
+          },
+          {
+            "cursor": "{{dark:magenta}}",
+            "background": "{{dark:magenta}}",
+            "selection": "{{dark:magenta}}33"
+          },
+          {
+            "cursor": "{{dark:teal}}",
+            "background": "{{dark:teal}}",
+            "selection": "{{dark:teal}}33"
+          },
+          {
+            "cursor": "{{dark:green}}",
+            "background": "{{dark:green}}",
+            "selection": "{{dark:green}}33"
+          },
+          {
+            "cursor": "{{dark:orange}}",
+            "background": "{{dark:orange}}",
+            "selection": "{{dark:orange}}33"
+          },
+          {
+            "cursor": "{{dark:red}}",
+            "background": "{{dark:red}}",
+            "selection": "{{dark:red}}33"
+          },
+          {
+            "cursor": "{{dark:yellow}}",
+            "background": "{{dark:yellow}}",
+            "selection": "{{dark:yellow}}33"
+          },
+          {
+            "cursor": "{{dark:rose}}",
+            "background": "{{dark:rose}}",
+            "selection": "{{dark:rose}}33"
+          }
+        ],
+        "version_control.added": "{{dark:codeInserted}}",
+        "version_control.modified": "{{dark:codeProperty}}",
+        "version_control.deleted": "{{dark:codeDeleted}}",
+        "version_control.word_added": "{{dark:insertedWordBackground}}",
+        "version_control.word_deleted": "{{dark:deletedWordBackground}}",
+        "version_control.conflict_marker.ours": "{{dark:successBackground}}",
+        "version_control.conflict_marker.theirs": "{{dark:infoBackground}}",
+        "editor.document_highlight.bracket_background": "{{dark:matchBase}}44",
+        "pane_group.border": "{{dark:lightBorder}}"
+      }
+    }
+  ]
+}

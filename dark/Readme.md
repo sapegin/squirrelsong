@@ -12,7 +12,6 @@
 - [iTerm2](../themes/iTerm2)
 - [Midnight Commander](../themes/Midnight%20Commander)
 - [Obsidian](../themes/Obsidian)
-- [Pearcleaner](../themes/Pearcleaner)
 - [Prism.js](../themes/PrismJs)
 - [Slack](../themes/Slack)
 - [Sublime Text](../themes/Sublime%20Text)
@@ -20,6 +19,7 @@
 - [Visual Studio Code](../themes/VSCode)
 - [Warp](../themes/Warp)
 - [WezTerm](../themes/WezTerm)
+- [Zed](../themes/Zed)
 
 ## Colors
 

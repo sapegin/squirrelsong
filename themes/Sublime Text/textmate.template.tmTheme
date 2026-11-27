@@ -53,7 +53,7 @@
 			<key>name</key>
 			<string>Values</string>
 			<key>scope</key>
-			<string>constant.numeric, constant.language.null, support.constant.property-value</string>
+			<string>constant.numeric, constant.language, support.constant.property-value, meta.property-value.css, entity.other.attribute-name.placeholder.css</string>
 			<key>settings</key>
 			<dict>
 				<key>foreground</key>
@@ -66,7 +66,7 @@
 			<key>name</key>
 			<string>Variable</string>
 			<key>scope</key>
-			<string>variable, constant.character, constant.other, constant.language, entity.other.custom-property</string>
+			<string>variable, constant.character, constant.other, entity.other.custom-property</string>
 			<key>settings</key>
 			<dict>
 				<key>foreground</key>
@@ -79,7 +79,7 @@
 			<key>name</key>
 			<string>Property/attribute</string>
 			<key>scope</key>
-			<string>meta.property.object, meta.mapping.key, meta.mapping.key.json, support.type.property-name, entity.other.attribute-name</string>
+			<string>meta.property.object, meta.mapping.key, meta.mapping.key.json, meta.mapping.key string, support.type.property-name, entity.other.attribute-name, meta.object-literal.key.js, meta.object-literal.key.ts, meta.object-literal.key.tsx, support.variable.property.js, support.variable.property.ts, support.variable.property.tsx, variable.other.property.js, variable.other.property.ts, variable.other.property.tsx, meta.property-name.css, entity.name.tag.yaml</string>
 			<key>settings</key>
 			<dict>
 				<key>foreground</key>
@@ -131,7 +131,7 @@
 			<key>name</key>
 			<string>Class name</string>
 			<key>scope</key>
-			<string>entity.name.class, entity.other.inherited-class, entity.other.pseudo-class</string>
+			<string>entity.name.class, entity.other.inherited-class, entity.other.pseudo-class, entity.other.pseudo-element.css, entity.name.struct.rust, entity.name.trait.rust, entity.name.impl.rust, entity.name.struct.go, storage.type.function.arrow.js, storage.type.function.arrow.ts, storage.type.function.arrow.tsx, keyword.control.at-rule.css, keyword.control.at-rule.media.css, keyword.control.at-rule.font-face.css</string>
 			<key>settings</key>
 			<dict>
 				<key>foreground</key>
@@ -157,7 +157,7 @@
 			<key>name</key>
 			<string>Function name</string>
 			<key>scope</key>
-			<string>entity.name.function</string>
+			<string>entity.name.function, entity.type.function, support.macro.rust, meta.function-call.python, meta.function-call.generic.python, support.function.builtin.python, support.function.calc.css, support.function.url.css, support.function.misc.css, support.function.shape.css</string>
 			<key>settings</key>
 			<dict>
 				<key>foreground</key>
@@ -209,7 +209,7 @@
 			<key>name</key>
 			<string>Tag brackets</string>
 			<key>scope</key>
-			<string>punctuation.definition.tag</string>
+			<string>punctuation.definition.tag, punctuation.definition.tag.closing.jsx, punctuation.definition.tag.end.jsx, punctuation.definition.tag.self-closing.jsx, punctuation.section.embedded.begin.js.jsx, punctuation.section.embedded.begin.js, punctuation.section.embedded.begin.ts, punctuation.section.embedded.begin.tsx, punctuation.section.embedded.end.js.jsx, punctuation.section.embedded.end.js, punctuation.section.embedded.end.ts, punctuation.section.embedded.end.tsx</string>
 			<key>settings</key>
 			<dict>
 				<key>foreground</key>
@@ -248,7 +248,7 @@
 			<key>name</key>
 			<string>Type</string>
 			<key>scope</key>
-			<string>support.class, support.type, entity.name.type, entity.name.interface</string>
+			<string>support.class, support.type, entity.name.type, entity.name.interface, meta.parameter-clause.swift, punctuation.separator.argument-label.swift, entity.name.package.go, storage.type.numeric.go, storage.type.string.go, support.type.primitive.ts, support.type.primitive.tsx, punctuation.separator.key-value.css, punctuation.separator.key-value.html, punctuation.separator.key-value.ts, punctuation.separator.key-value.tsx, punctuation.separator.key-value.mapping.yaml, punctuation.separator.dictionary.key-value.json, punctuation.accessor.js, punctuation.accessor.ts, punctuation.accessor.tsx, punctuation.accessor.js.jsx, punctuation.accessor.go, punctuation.accessor.rust, punctuation.separator.colon.python, punctuation.separator.dict.python, punctuation.separator.annotation.python, punctuation.separator.period.python, punctuation.section.class.begin.python, punctuation.section.function.begin.python</string>
 			<key>settings</key>
 			<dict>
 				<key>foreground</key>
@@ -287,7 +287,7 @@
 			<key>name</key>
 			<string>Important 1</string>
 			<key>scope</key>
-			<string>keyword.other.important</string>
+			<string>keyword.other.important, keyword.other.important.css</string>
 			<key>settings</key>
 			<dict>
 				<key>foreground</key>
@@ -313,7 +313,7 @@
 			<key>name</key>
 			<string>Important 3</string>
 			<key>scope</key>
-			<string>keyword.control.anchor, variable.language.this, entity.other.attribute-name.id</string>
+			<string>keyword.control.anchor, variable.language.this, variable.language.swift, variable.language.this.js, variable.language.this.ts, variable.language.this.tsx, variable.language.self.rust, variable.language.special.self.python, entity.other.attribute-name.id, entity.other.attribute-name.id.css</string>
 			<key>settings</key>
 			<dict>
 				<key>foreground</key>
@@ -352,13 +352,39 @@
 			<key>name</key>
 			<string>Operator</string>
 			<key>scope</key>
-			<string>punctuation.definition.group, keyword.operator.quantifier, keyword.operator.assignment</string>
+			<string>punctuation.definition.group, keyword.operator</string>
 			<key>settings</key>
 			<dict>
 				<key>foreground</key>
 				<string>{{codeOperator}}</string>
 				<key>fontStyle</key>
 				<string>{{codeOperatorStyle}}</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>name</key>
+			<string>Punctuation (muted)</string>
+			<key>scope</key>
+			<string>meta.brace.round.js, meta.brace.round.ts, meta.brace.round.tsx, meta.brace.square.js, meta.brace.square.ts, meta.brace.square.tsx, punctuation.definition.parameters.begin.js, punctuation.definition.parameters.begin.ts, punctuation.definition.parameters.begin.tsx, punctuation.definition.parameters.end.js, punctuation.definition.parameters.end.ts, punctuation.definition.parameters.end.tsx, punctuation.definition.parameters.begin.swift, punctuation.definition.parameters.end.swift, punctuation.definition.arguments.begin.swift, punctuation.definition.arguments.end.swift, punctuation.definition.function-arguments.begin.swift, punctuation.definition.function-arguments.end.swift, punctuation.definition.block.tsx, punctuation.definition.block.ts, punctuation.separator.comma.js, punctuation.separator.comma.ts, punctuation.separator.comma.tsx, punctuation.terminator.statement.js, punctuation.terminator.statement.ts, punctuation.terminator.statement.tsx, punctuation.definition.string.begin.js, punctuation.definition.string.end.js, punctuation.definition.string.begin.ts, punctuation.definition.string.end.ts, punctuation.definition.string.begin.tsx, punctuation.definition.string.end.tsx, punctuation.definition.string.template.begin.ts, punctuation.definition.string.template.end.ts, punctuation.definition.template-expression.begin.ts, punctuation.definition.template-expression.end.ts, punctuation.definition.template-expression.begin.js, punctuation.definition.template-expression.end.js, punctuation.definition.template-expression.begin.tsx, punctuation.definition.template-expression.end.tsx, punctuation.definition.typeparameters.begin.ts, punctuation.definition.typeparameters.end.ts, punctuation.section.collection-type.begin.swift, punctuation.section.collection-type.end.swift, punctuation.definition.code-block.begin.swift, punctuation.definition.code-block.end.swift, punctuation.definition.attribute.swift, support.punctuation.expression.begin.swift, support.punctuation.expression.end.swift, meta.function-call.swift, punctuation.definition.string.begin.html, punctuation.definition.string.end.html, punctuation.definition.string.begin.css, punctuation.definition.string.end.css, punctuation.definition.string.begin.json, punctuation.definition.string.end.json, punctuation.definition.string.begin.python, punctuation.definition.string.end.python, punctuation.definition.string.begin.rust, punctuation.definition.string.end.rust, punctuation.definition.string.begin.go, punctuation.definition.string.end.go, punctuation.section.array.begin.json, punctuation.section.array.end.json, punctuation.section.dictionary.begin.json, punctuation.section.dictionary.end.json, punctuation.separator.array.json, punctuation.separator.dictionary.pair.json, punctuation.definition.arguments.begin.python, punctuation.definition.arguments.end.python, punctuation.definition.dict.begin.python, punctuation.definition.dict.end.python, punctuation.definition.list.begin.python, punctuation.definition.list.end.python, punctuation.separator.arguments.python, punctuation.section.parameters.begin.python, punctuation.section.parameters.end.python, punctuation.separator.annotation.parameter.python, punctuation.separator.annotation.return.python, punctuation.accessor.dot.python, punctuation.section.property-list.css, punctuation.separator.css, punctuation.terminator.rule.css, punctuation.definition.entity.css, punctuation.definition.entity.html, punctuation.definition.keyword.css, punctuation.definition.constant.css, punctuation.definition.custom-property.css, punctuation.section.function.begin.bracket.round.css, punctuation.section.function.end.bracket.round.css, punctuation.definition.block.begin.go, punctuation.definition.block.end.go, punctuation.separator.go, punctuation.section.block.begin.rust, punctuation.section.block.end.rust, punctuation.section.group.begin.rust, punctuation.section.group.end.rust, punctuation.section.parameters.begin.rust, punctuation.section.parameters.end.rust, punctuation.definition.generic.begin.rust, punctuation.definition.generic.end.rust, punctuation.separator.rust, punctuation.terminator.rust, punctuation.definition.binding-pattern.object.tsx, punctuation.definition.block.sequence.item.yaml, meta.attribute.rust</string>
+			<key>settings</key>
+			<dict>
+				<key>foreground</key>
+				<string>{{codePunctuation}}</string>
+				<key>fontStyle</key>
+				<string>{{codePunctuationStyle}}</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>name</key>
+			<string>Function argument (Swift)</string>
+			<key>scope</key>
+			<string>variable.parameter.function.swift</string>
+			<key>settings</key>
+			<dict>
+				<key>foreground</key>
+				<string>{{codeVariable}}</string>
+				<key>fontStyle</key>
+				<string>{{codeVariableStyle}}</string>
 			</dict>
 		</dict>
 		<dict>
